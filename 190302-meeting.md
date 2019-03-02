@@ -49,3 +49,6 @@ class buf{
 }
 ```
 
+## 5. 버튼 레이아웃 밑에 남는 공간에 대한 아이디어
+
+  * [android:layout_alignParentBottom="true"](https://www.concretepage.com/android/android-scrollview-with-fixed-header-and-footer-layout-example)
